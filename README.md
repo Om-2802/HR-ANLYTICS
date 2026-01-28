@@ -1,4 +1,5 @@
 📌 HR Analytics Dashboard Project
+
 📖 Project Overview
 
 The HR Analytics Dashboard project is designed to analyze employee data and provide meaningful insights into workforce performance and attrition trends. Using Power BI, this project helps HR teams understand the key reasons behind employee turnover and supports better decision-making for improving retention and employee satisfaction.
