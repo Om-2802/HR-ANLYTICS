@@ -6,33 +6,33 @@ The HR Analytics Dashboard project is designed to analyze employee data and prov
 
 🎯 Key Objectives
 
-Monitor employee attrition rate
+* Monitor employee attrition rate
 
-Identify factors affecting employee turnover
+* Identify factors affecting employee turnover
 
-Analyze workforce demographics and job roles
+* Analyze workforce demographics and job roles
 
-Support HR teams in improving retention strategies
+* Support HR teams in improving retention strategies
 
 ✨ Project Features
 
-Attrition Analysis
-Tracks employee attrition based on department, age group, salary, and job role.
+* Attrition Analysis
+    Tracks employee attrition based on department, age group, salary, and job role.
 
-Interactive Dashboard
-Provides dynamic filters and slicers for easy exploration of HR data.
+* Interactive Dashboard
+    Provides dynamic filters and slicers for easy exploration of HR data.
 
-Employee Demographics Insights
-Shows distribution of employees by gender, age, and education background.
+* Employee Demographics Insights
+    Shows distribution of employees by gender, age, and education background.
 
-Job Role & Department Trends
-Highlights which roles and departments face the highest attrition.
+* Job Role & Department Trends
+    Highlights which roles and departments face the highest attrition.
 
-KPI Metrics
-Displays important HR indicators such as total employees, active employees, attrition count, and attrition percentage.
+* KPI Metrics
+    Displays important HR indicators such as total employees, active employees, attrition count, and attrition percentage.
 
-Attrition Trend Visualization
-Helps understand attrition patterns across different age groups and experience levels.
+* Attrition Trend Visualization
+    Helps understand attrition patterns across different age groups and experience levels.
 
 🛠 Tools & Technologies Used
 
